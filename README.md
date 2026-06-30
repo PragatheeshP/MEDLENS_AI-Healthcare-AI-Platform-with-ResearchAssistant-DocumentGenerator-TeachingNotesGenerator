@@ -438,9 +438,9 @@ This project is proprietary and confidential. Unauthorized copying, distribution
 
 ---
 
-## Support
-
-For issues, feature requests, or API key setup assistance, contact the MEDLENS development team.
+## Support team
+git userid:
+@rsakthivel08 @madeshwaran888
 
 ---
 
